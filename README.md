@@ -49,6 +49,8 @@ English interface with fictional demo projects. Screenshots are captured from th
 
 ## Start here
 
+**Set up the Site and the Codex Hook together.** Send this repository link to Codex in the desktop app and ask it to follow [the setup guide](docs/SETUP.md). It walks through installing the Hook, publishing your private board, and connecting the two. You'll select the directory to track and review the Hook in `/hooks`.
+
 **Ask Sites to build your copy.** Open a Codex or ChatGPT Work chat with Sites available, then paste:
 
 > @Sites Use https://github.com/patrlean/idea-flows-site as the template for my own Idea Flows site. Follow its AGENTS.md and docs/DEPLOY.md. Use the English interface (`language: "en"`), keep the existing layout, start with an empty board, create my own owner-private Site and storage, run the checks, and publish it. Return my verified Site URL and help connect its plugin. Do not reuse the template author's Site identity, data, or credentials.

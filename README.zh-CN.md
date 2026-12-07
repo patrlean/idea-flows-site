@@ -51,6 +51,8 @@ Idea Flows 的核心是**不需要用户手动维护项目状态**。你只需�
 
 ## 最快开始
 
+**一起安装 Codex Hook 和私有站点。** 在桌面端把本仓库链接发给 Codex，请它按 [安装指南](docs/SETUP.md) 安装 Hook、创建你的私有看板并配置同步。你需要选定要跟踪的目录，然后在 `/hooks` 中审阅并信任 Hook。
+
 在可用 **Sites** 的 Codex 或 ChatGPT Work 对话里复制下面这段：
 
 > @Sites 请使用 https://github.com/patrlean/idea-flows-site 作为模板，创建我自己的 Idea Flows 站点。先阅读 AGENTS.md 与 docs/DEPLOY.md，界面使用简体中文（`language: "zh-CN"`），保留现有排版、五种状态、卡片操作和动画。新建属于我的独立站点与存储，首次使用空看板，默认仅我可访问。缺少必要的账户连接时再提示我，其他设置先用模板默认值。运行检查，通过 Sites 正式发布，验证实际网址和 MCP 工具后返回站点链接，并帮助连接本站插件。不要复用模板作者的站点 ID、项目数据或凭据。
