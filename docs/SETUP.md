@@ -5,14 +5,14 @@ Send this repository link to Codex in the desktop app and ask it to install the 
 ## For the Codex agent
 
 1. **Select the project to track.** Use the directory the user named, or ask which directory to track. Use the current workspace when the user has explicitly selected it for tracking. Reuse an existing enrollment for that directory. Check that Sites is available before creating anything.
-2. **Install the published Hook.** Check `codex plugin list --json` and reuse the Idea Flows plugin if it already provides `connect-site`. This preview uses the matching Hook branch. For a fresh install, run:
+2. **Install the published Hook.** Check `codex plugin list --json` and reuse Idea Flows 0.3.1 or later if it provides `connect-site` and the native Hooks inventory shows its two lifecycle hooks. This preview uses the matching Hook branch. For a fresh install, run:
 
    ```sh
    codex plugin marketplace add patrlean/idea-flows-hook --ref codex/single-link-setup
    codex plugin add idea-flows@idea-flows-tools --json
    ```
 
-   Use the installed path returned by Codex to locate `scripts/idea_flows.py`. Run its `init` command and enroll the selected directory with `enroll --id <stable-id> --name <project-name> --cwd <absolute-directory>`. If already installed without `connect-site`, preserve the existing settings and explain the upgrade before changing the marketplace. Read the installed Hook manifest if activation is unclear.
+   Use the installed path returned by Codex to locate `scripts/idea_flows.py`. Run its `init` command and enroll the selected directory with `enroll --id <stable-id> --name <project-name> --cwd <absolute-directory>`. If the installed version needs an upgrade, preserve the existing settings and explain the upgrade before changing the marketplace. This preview uses a native `.codex-plugin/plugin.json` manifest because Codex CLI 0.172.0 installs the portable package but skips its lifecycle hooks.
 3. **Create and publish the private Site.** Follow [DEPLOY.md](DEPLOY.md) and the Sites skill. Keep the private Site checkout and its deployment ID separate from the public source. Reuse the intended Site on retry after confirming the project ID, ownership and access. Set a unique random `IDEA_SYNC_SECRET` as a Sites runtime secret before deployment if the Site is new. Preserve an existing Site secret. For an existing Site whose key cannot be recovered, ask before replacing it because existing integrations may use it.
 4. **Connect the Hook to the deployed Site.** Confirm the Site is owner-private and its deployment succeeded. In the authenticated Sites connection, retrieve the supported service-access credential for that same Site. Call the installed `python3 <installed-path>/scripts/idea_flows.py connect-site`. Pass one JSON line on stdin through a non-echoing bridge. A terminal session displays its input-hidden prompt.
 
