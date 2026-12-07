@@ -51,7 +51,7 @@ Idea Flows 的核心是**不需要用户手动维护项目状态**。你只需�
 
 ## 最快开始
 
-**一起安装 Codex Hook 和私有站点。** 在桌面端把本仓库链接发给 Codex，请它按 [安装指南](docs/SETUP.md) 安装 Hook、创建你的私有看板并配置同步。你需要选定要跟踪的目录，然后在 `/hooks` 中审阅并信任 Hook。
+**一起安装 Codex Hook 和私有站点。** 在桌面端把本仓库链接发给 Codex，请它按 [安装指南](docs/SETUP.md) 安装 Hook、创建你的私有看板并配置同步。你需要选定要跟踪的目录，然后在 **设置 → Hooks** 中审阅并信任 Hook。
 
 在可用 **Sites** 的 Codex 或 ChatGPT Work 对话里复制下面这段：
 
