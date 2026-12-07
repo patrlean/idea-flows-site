@@ -5,7 +5,9 @@ Lay out the work scattered across your AI chats.
 [![Use this template](https://img.shields.io/badge/Use_this_template-111827?style=for-the-badge&logo=github)](https://github.com/patrlean/idea-flows-site/generate)
 [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-e5e7eb?style=for-the-badge)](README.zh-CN.md)
 
-## Why Idea Flows exists
+<a id="why-idea-flows-exists"></a>
+
+## Motivation
 
 Working with AI can mean five windows open at once: one fixing a bug, one building a page, one refactoring a backend, one researching a question, and another exploring an idea that just came to mind. Several tasks move forward together, while your attention keeps switching between them. Each return means finding your place again: the context, the progress, and the next step.
 

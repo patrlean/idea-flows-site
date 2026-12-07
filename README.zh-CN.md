@@ -5,7 +5,9 @@
 [![使用此模板](https://img.shields.io/badge/%E4%BD%BF%E7%94%A8%E6%AD%A4%E6%A8%A1%E6%9D%BF-111827?style=for-the-badge&logo=github)](https://github.com/patrlean/idea-flows-site/generate)
 [![English](https://img.shields.io/badge/English-e5e7eb?style=for-the-badge)](README.md)
 
-## 为什么做 Idea Flows
+<a id="为什么做-idea-flows"></a>
+
+## Motivation
 
 这个项目不仅仅是个任务自动看板，它其实源自于 AI 时代多任务切换时带来的眩晕和焦虑感。
 
