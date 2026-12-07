@@ -9,11 +9,13 @@ Lay out the work scattered across your AI chats.
 
 ## Motivation
 
-Working with AI can mean five windows open at once: one fixing a bug, one building a page, one refactoring a backend, one researching a question, and another exploring an idea that just came to mind. Several tasks move forward together, while your attention keeps switching between them. Each return means finding your place again: the context, the progress, and the next step.
+I built Idea Flows because working on several things with AI at once can feel faster and still leave me exhausted at the end of the day.
 
-Idea Flows grew out of how disorienting and stressful that switching can feel. It **lays those scattered tasks out in front of you**, so you can see what is still an idea, what is being researched or built, what is finished, and where each task last moved forward. The goal is to help you stay oriented and feel less overwhelmed when working on many things with AI.
+You might have five windows open. One is fixing a bug, one is building a page, one is refactoring the backend, another is for an idea that just popped into your head, and by now you're not sure what the fifth one is doing. Every time you switch back, you have to remember where you left off and what the conversation needs from you. Sometimes you're still thinking about the previous task while you're trying to work on the next one.
 
-Automatic updates serve that goal. You should not have to remember every project's state or maintain another board by hand. Keep chatting and working; Idea Flows keeps an overview you can return to.
+I got the idea in part from Sergey Kuhne's essay. After a round of work, he puts the task back in his queue and can set it aside for a while. I wanted to be able to close a window after making a little progress and pick it up again a couple of days later. [How I'm fighting the AI Brain Fry](https://sergeykuhne.com/blog/fighting-ai-brain-fry)
+
+Having to write a status update before switching away would be one more thing to remember. So I started with the information that's already in the conversation. Keep working on the same thing and its existing card gets updated. When you come back, the card shows where you left off, and you can open the original conversation for the details. I'd like to be able to come back to a task after two days and know within a minute how to carry on.
 
 ## Keep chatting. Status updates automatically.
 
